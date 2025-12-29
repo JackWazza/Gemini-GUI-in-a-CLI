@@ -1,0 +1,3 @@
+selenium
+rich
+undetected_chromedriver
